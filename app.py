@@ -354,8 +354,11 @@ elif module_choice == "Target CGPA Calculator":
 
 
 # # # Steps to Rum : 
-# # # cd "/Users/anshkumarsingh/Desktop/PBL Code"
+# # # cd "/Users/anshkumarsingh/Desktop/PBL - 2428010128"
 # # # source venv/bin/activate
+
+# python -m streamlit run app.py --logger.level=debug
+# OR
 # # # streamlit run app.py
 
 # NAME : ANSH KUMAR SINGH
